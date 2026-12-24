@@ -1,4 +1,4 @@
-# CodeAlpha Language Translation Tool
+# Language Translation Tool
 
 A lightweight React + Vite translation workspace for the CodeAlpha AI internship Language Translation Tool task. It uses the MyMemory Translation API and browser-native Clipboard and Speech Synthesis APIs. It is a conventional translation utility; it does not use an LLM or paid AI API.
 
